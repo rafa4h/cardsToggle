@@ -7,26 +7,35 @@
     <title>Cards Taggle</title>
 </head>
 <body>
-  <div class="card" id="card1">
-   <img src="https://toptripadventure.com.br/wp-content/uploads/2020/01/pontaGrossa.jpg" alt="">
-   <h2>Buraco do Padre</h2>
-   <p>Um exelente ponto turistico em Ponta Grossa</p>
+    <center>
+    <h1>PONTOS TURISTICOS</h1>
+  
+    <div class="card" id="card1">
+        <img src="https://toptripadventure.com.br/wp-content/uploads/2020/01/pontaGrossa.jpg" alt="">
+        <h2>Buraco do Padre</h2>
+        <p>Um exelente ponto turistico em Ponta Grossa</p>
 </div>
   <div class="card desligar" id="card2">
-   <img src="https://toptripadventure.com.br/wp-content/uploads/2020/01/pontaGrossa.jpg" alt="">
+   <img src="https://www.eltonbrunetti.com.br/wp-content/uploads/2022/05/quadro-pintura-cataratas-do-iguacu-60x90-elton-brunetti-jpeg.webp" alt="">
    <h2>Cataratas do Iguaçu</h2>
-   <p>Um exelente ponto turistico em Ponta Grossa</p>
+   <p>Um exelente ponto turistico em Cataratas do Iguaçu</p>
 </div>
-   <button id="botao">Alternar</button>
+   
    <script>
        cartao1 = document.getElementById("card1");
        cartao2 = document.getElementById("card2");
-       botao = document.getElementById("botao");
+
        
-       botao.addEventListener("click" , ()=>{
+       cartao1.addEventListener("mouseover" , ()=>{
+           cartao1.classList.toggle("desligar");
+           cartao2.classList.toggle("desligar");
+       })
+
+        cartao2.addEventListener("mouseover" , ()=>{
            cartao1.classList.toggle("desligar");
            cartao2.classList.toggle("desligar");
        })
    </script>
+   </center>
 </body>
 </html>
